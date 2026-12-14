@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Kaushal Shetty | Portfolio</title>
+<meta name="description" content="Portfolio of Kaushal Shetty – academic profile, skills, certifications and mini-project." />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<a class="skip" href="#home">Skip to content</a>
+<header class="nav">
+  <a href="#home" class="brand">Kaushal<span>.</span></a>
+  <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="menu">☰</button>
+  <nav id="menu" aria-label="Main">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a>
+    <a href="#certifications">Certifications</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <div>
+    <p class="eyebrow">Hello, I'm</p>
+    <h1>Kaushal Shetty</h1>
+    <p class="typed" aria-live="polite"></p>
+    <p class="lead">A computer engineering student who enjoys building practical web apps that solve everyday campus problems.</p>
+    <div class="actions"><a class="btn" href="#projects">View my project</a><a class="btn ghost" href="#contact">Contact me</a></div>
+  </div>
+  <img class="photo" src="assets/profile.jpg" alt="Profile photograph of Kaushal Shetty" width="280" height="280" />
+</section>
+
+<section id="about">
+  <h2>About Me</h2>
+  <div class="grid3">
+    <article class="card"><h3>Academic background</h3><p>B.Tech. in Computer Science Engineering (2026–2030).&nbsp;
+HSC Science- 76.50%, 2026.
+SSC - 93.60%</p></article>
+    <article class="card"><h3>Interests</h3><p>Agentic AI systems, C programming, open-source, UI design and automation with Python.</p></article>
+    <article class="card"><h3>Career objective</h3><p>To grow as a full-stack developer in a team that values clean code, learning and real user impact.</p></article>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="grid2">
+    <div class="card"><h3>Technical</h3>
+      <div class="bar" data-level="85"><span>HTML &amp; CSS</span><i></i></div>
+      <div class="bar" data-level="75"><span>C&nbsp; &amp; Cpp&nbsp;</span><i></i></div>
+      <div class="bar" data-level="80"><span>Linux</span><i></i></div>
+      <div class="bar" data-level="70"><span>Python</span><i></i></div>
+      <div class="bar" data-level="70"><span>Git &amp; GitHub</span><i></i></div>
+    </div>
+    <div class="card"><h3>Professional</h3>
+      <ul class="tags"><li>Teamwork</li><li>Communication</li><li>Problem solving</li><li>Time management</li><li>Presentation</li><li>Adaptability</li></ul>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <article class="card project">
+    <img src="assets/logo.svg" alt="IndieIU project logo" width="120" height="120" />
+    <div>
+      <h3>IndieIU – Student Independent Web Portal</h3>
+      <p>A one-stop map to everything a student needs in college — study materials, timetables, lab manuals, notices and verified links to college resources, all in one place.</p>
+      <h4>Features</h4>
+      <ul><li>One-stop map of college materials and links</li><li>Subject-wise notes, previous year papers and lab manuals</li><li>Timetable, exam dates and college notices</li><li>Search across everything in the portal</li></ul>
+      <p class="muted">Tech: HTML, CSS, JavaScript, Python (Flask), MySQL</p>
+    </div>
+  </article>
+</section>
+
+<section id="certifications">
+  <h2>Certifications</h2>
+  <div class="grid3">
+    <article class="card cert"><span class="badge">IIT Bombay</span><h3>Spoken Tutorial – Python</h3><p>Completed 2026</p></article>
+    <article class="card cert"><span class="badge">LinkedIn Learning</span><h3>Learning Github</h3><p>Completed 2026</p></article>
+    <article class="card cert"><span class="badge">GitHub</span><h3>GitHub Foundations</h3><p>Completed 2026</p></article>
+  </div>
+</section>
+
+<section id="gallery">
+  <h2>Project Gallery</h2>
+  <div class="grid3 gallery">
+    <figure class="card"><button class="zoom" data-src="assets/logo.svg" aria-label="Enlarge project logo"><img src="assets/logo.svg" alt="IndieIU logo" /></button><figcaption>Project logo</figcaption></figure>
+    <figure class="card"><button class="zoom" data-src="assets/poster.svg" aria-label="Enlarge project poster"><img src="assets/poster.svg" alt="IndieIU poster" /></button><figcaption>Project poster</figcaption></figure>
+    <figure class="card"><video src="assets/demo.mp4" controls muted playsinline poster="assets/poster.svg" aria-label="Project demonstration video"></video><figcaption>Demonstration video</figcaption></figure>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="grid2">
+    <form id="contact-form" class="card" novalidate>
+      <label for="name">Name</label><input id="name" name="name" required maxlength="100" placeholder="Your name" />
+      <label for="email">Email</label><input id="email" name="email" type="email" required maxlength="255" placeholder="you@example.com" />
+      <label for="message">Message</label><textarea id="message" name="message" rows="5" required maxlength="1000"></textarea>
+      <p class="form-msg" role="status"></p>
+      <button class="btn" type="submit">Send message</button>
+    </form>
+    <div class="card">
+      <h3>Kaushal Shetty</h3>
+      <p>Email: <a href="mailto:shettyk682@gmail.com">shettyk682@gmail.com</a></p>
+      <h3>Professional Links</h3>
+      <p><a href="https://github.com/Kauuhuhu" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/kaushal-shetty-35328843b?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android" target="_blank" rel="noopener">LinkedIn</a></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<dialog id="lightbox"><img alt="Enlarged view" /><button class="btn" id="close-lb">Close</button></dialog>
+<button id="top" aria-label="Back to top">↑</button>
+<footer>© <span id="year"></span> Kaushal Shetty</footer>
+<script src="script.js"></script>
+</body>
+</html>
