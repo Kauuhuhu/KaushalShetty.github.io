@@ -26,14 +26,4 @@ document.querySelectorAll('.zoom').forEach(z=>z.addEventListener('click',()=>{lb
 document.getElementById('close-lb').addEventListener('click',()=>lb.close());
 lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
 
-// Contact form: validate, then open the visitor's email app addressed to Kaushal
-document.getElementById('contact-form').addEventListener('submit',e=>{e.preventDefault();
-  const f=e.target,msg=f.querySelector('.form-msg'),n=f.name.value.trim(),em=f.email.value.trim(),m=f.message.value.trim();
-  msg.className='form-msg err';
-  if(!n)return msg.textContent='Please enter your name.';
-  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em))return msg.textContent='Please enter a valid email.';
-  if(m.length<5)return msg.textContent='Please write a message (at least 5 characters).';
-  location.href='mailto:shettyk682@gmail.com?subject='+encodeURIComponent('Portfolio message from '+n)+'&body='+encodeURIComponent(m+'\n\nFrom: '+n+' <'+em+'>');
-  msg.className='form-msg ok';msg.textContent='Thanks! Your email app is opening to send the message.';f.reset()});
-
 document.getElementById('year').textContent=new Date().getFullYear();
