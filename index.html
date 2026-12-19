@@ -92,11 +92,14 @@ SSC - 93.60%</p></article>
 <section id="contact">
   <h2>Contact</h2>
   <div class="grid2">
-    <form id="contact-form" class="card" novalidate>
-      <label for="name">Name</label><input id="name" name="name" required maxlength="100" placeholder="Your name" />
-      <label for="email">Email</label><input id="email" name="email" type="email" required maxlength="255" placeholder="you@example.com" />
-      <label for="message">Message</label><textarea id="message" name="message" rows="5" required maxlength="1000"></textarea>
-      <p class="form-msg" role="status"></p>
+    <form id="contact-form" class="card" action="YOUR_WEB_APP_EXEC_URL" method="POST" accept-charset="UTF-8">
+      <label for="name">Name</label>
+      <input id="name" name="name" type="text" required maxlength="100" autocomplete="name" placeholder="Your name" />
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" required maxlength="255" autocomplete="email" placeholder="you@example.com" />
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="5" required maxlength="1000" placeholder="Write your message (up to 1000 characters)"></textarea>
+      <p class="muted">Privacy notice: Submitting this form sends your name, email, and message directly to the configured Google Apps Script endpoint to reply to your inquiry. Please do not include passwords or sensitive personal data.</p>
       <button class="btn" type="submit">Send message</button>
     </form>
     <div class="card">
